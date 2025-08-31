@@ -1,0 +1,58 @@
+# --- Python / Virtual envs ---
+venv_streamlit/
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.python-version
+
+# --- Packaging / builds ---
+*.egg-info/
+.eggs/
+dist/
+build/
+wheels/
+pip-wheel-metadata/
+
+# --- Caches / testing / coverage ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# --- Notebooks ---
+.ipynb_checkpoints/
+
+# --- Logs / temp ---
+*.log
+logs/
+tmp/
+*.tmp
+
+# --- Streamlit (เก็บ config ได้ แต่ห้าม secrets) ---
+.streamlit/secrets.toml
+.streamlit/credentials.toml
+
+# --- Env / secrets (ถ้ามี) ---
+.env
+.env.*
+*.pem
+*.key
+
+# --- IDE / Editors ---
+.vscode/
+*.code-workspace
+.idea/
+*.iml
+
+# --- OS cruft ---
+.DS_Store
+Thumbs.db
